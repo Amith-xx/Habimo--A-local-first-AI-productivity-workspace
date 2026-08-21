@@ -1,0 +1,51 @@
+# Secrets — never commit
+.env
+
+# Uploads — never commit user files
+uploads/*
+!uploads/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.Python
+venv/
+.venv/
+.pytest_cache/
+
+# Alembic compiled
+alembic/versions/*.pyc
+
+# Node / Next.js
+node_modules/
+.next/
+out/
+.npm/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Internal planning/process docs — not part of the public project
+CLAUDE.md
+AGENTS.md
+DECISIONS.md
+ARCHITECTURE.md
+PROJECT_BLUEPRINT.md
+DEVELOPMENT_ROADMAP.md
+IMPLEMENTATION_ORDER.md
+PRE_IMPLEMENTATION_REVIEW.md
+TASKS.md
+SESSION.md
+.claude/

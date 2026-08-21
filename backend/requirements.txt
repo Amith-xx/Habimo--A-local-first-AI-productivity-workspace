@@ -1,0 +1,22 @@
+fastapi
+uvicorn[standard]
+sqlalchemy[asyncio]
+asyncpg
+psycopg2-binary
+alembic
+pydantic-settings
+pydantic[email]
+PyJWT
+PyMuPDF
+python-docx
+chromadb>=0.5.0,<1.0.0
+httpx
+python-multipart
+aiofiles
+sse-starlette
+Pillow
+
+# Testing
+pytest
+pytest-asyncio
+anyio[trio]
